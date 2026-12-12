@@ -6,11 +6,11 @@
 #
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
-#   Version : 1.0.0  — Professional Edition
+#   Version : 1.0  — Professional Edition
 #   License : MIT
 #   Python  : 3.8+
 #
-#   Changelog v1.0.0
+#   Changelog v1.0
 #   ─────────────────────────────────────────────────────────
 #   [NEW]  Stdlib YAML-subset parser — multi-document streams,
 #          maps / lists, flow collections, block scalars, lines
@@ -50,7 +50,7 @@ from urllib.parse import urlsplit
 
 
 
-__version__ = "1.0.0"
+__version__ = "1.0"
 
 
 __author__  = "khaled.s.haddad"
@@ -62,7 +62,7 @@ __website__ = "owlsec.org"
 __license__ = "MIT"
 
 
-__edition__ = "1.0.0 — Professional Edition"
+__edition__ = "1.0 — Professional Edition"
 
 
 
