@@ -7,7 +7,7 @@
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
 #   Version : 1.0  — Professional Edition
-#   License : MIT
+#   License : GPL-3.0
 #   Python  : 3.8+
 #
 #   Changelog v1.0
@@ -59,7 +59,7 @@ __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 
 
-__license__ = "MIT"
+__license__ = "GPL-3.0"
 
 
 __edition__ = "1.0 — Professional Edition"
